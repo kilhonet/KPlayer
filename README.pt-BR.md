@@ -8,12 +8,9 @@
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
-![Source](https://img.shields.io/badge/source-GPL--2.0--or--later-lightgrey)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/kplayer?lang=pt)
 
 ![Captura de tela do KPlayer](images/kplayer-en.webp)
-
-> A interface do programa não tem tradução para português; ela é exibida em inglês. Os nomes de botões e opções abaixo aparecem como na tela.
 
 ## Visão geral
 
@@ -31,13 +28,20 @@ Todos os atalhos de teclado e ações do mouse podem ser alterados, e as legenda
 - **Arrastar e soltar** — solte na janela principal para substituir a lista e tocar na hora, ou na janela da lista de reprodução para adicionar à lista. Solte uma pasta e apenas os arquivos de mídia dela são adicionados.
 - **Próximos episódios adicionados automaticamente** — ao abrir um arquivo, os arquivos relacionados da mesma pasta (Episódio 1, Episódio 2…) entram na lista em ordem.
 - **Lista de reprodução** — arraste para reordenar, repetição (todos ou um), ordem aleatória, e a lista é lembrada depois que você fecha o programa.
-- **Legendas** — mostrar/ocultar, troca de faixa, fonte, tamanho, cor, negrito, contorno, sombra, posição e alinhamento, e escolha automática do idioma da legenda conforme o idioma de exibição do Windows.
-- **Controle da reprodução** — pular capítulos, avançar quadro a quadro, velocidade (0,25×–4,0×), capturas de tela (JPG/PNG).
+- **Legendas** — lê legendas SMI, SRT, ASS, SSA, VTT, SUB/IDX e SUP e carrega automaticamente os arquivos de legenda que contêm o nome do vídeo. Mostrar/ocultar, troca de faixa, fonte, tamanho, cor, negrito, contorno, sombra, posição e alinhamento, e escolha automática do idioma da legenda conforme o idioma da interface. Solte um arquivo de legenda na janela e ele é adicionado ao vídeo atual na hora.
+- **Controle da reprodução** — pular capítulos, avançar quadro a quadro, velocidade (0,25×–4,0×, passo ajustável, pode continuar no próximo arquivo), girar o vídeo, capturas de tela (JPG/PNG).
+- **Continuar assistindo** — ao abrir o KPlayer de novo, o arquivo que você estava vendo já vem selecionado, e ao reproduzi-lo ele continua de onde parou.
+- **Repetição A-B** — pressione `[` no início e `]` no fim para repetir só esse trecho. O trecho é marcado na barra de progresso, e você pode mover o início e o fim quadro a quadro.
+- **Reproduzir de trás para frente** — ative no menu do botão direito e o vídeo corre ao contrário.
+- **Teclas de mídia do teclado** — as teclas reproduzir/pausar, parar, próxima e anterior funcionam mesmo enquanto você usa outro programa.
 - **Painel de informações** — pressione `TAB` para ver de relance os dados do arquivo, codec, resolução, quadros e áudio.
-- **Normalização de volume** — reduz a diferença entre sons baixos e altos (intensidade ajustável).
-- **Atalhos e mouse personalizáveis** — defina teclas para 30 ações e escolha o que fazem o clique, o clique duplo, o botão do meio e a roda.
+- **Normalização de volume** — reduz a diferença entre sons baixos e altos (intensidade ajustável). Você também pode escolher o dispositivo de saída de áudio.
+- **Reprodução de música** — músicas sem capa aparecem como um disco girando com o título da faixa.
+- **Super-resolução (VSR)** — em placas de vídeo NVIDIA RTX e Intel, amplia vídeos pequenos com nitidez até o tamanho da janela.
+- **Atalhos e mouse personalizáveis** — defina teclas para 43 ações e escolha o que fazem o clique, o clique duplo, o botão do meio, a roda e os botões Voltar/Avançar.
 - **Associação de arquivos** — registre os tipos de arquivo um a um nas configurações e abra direto o seletor de aplicativos padrão do Windows.
-- **Visual limpo** — janela escura sem bordas, sempre visível, lembra a posição e o tamanho da janela.
+- **Visual limpo** — janela escura sem bordas, sempre visível, lembra a posição e o tamanho da janela. Você também pode deixar a barra superior e a barra de controle sempre à vista ou escondê-las de vez.
+- **23 idiomas** — disponível em 23 idiomas, entre eles coreano, inglês, japonês e chinês (simplificado e tradicional); em árabe, a interface passa a ser da direita para a esquerda.
 
 ## Download / Instalação
 
@@ -48,7 +52,7 @@ Todos os atalhos de teclado e ações do mouse podem ser alterados, e as legenda
 
 Para a versão portátil, descompacte o ZIP em qualquer lugar e execute `KPlayer.exe`.
 
-Ao terminar a instalação, o instalador associa ao KPlayer os arquivos mais comuns, como MP4, MKV, AVI, MOV, WMV, WebM, TS, MP3, FLAC, M4A e WAV. A versão portátil não mexe nas associações; registre as que quiser em Settings → **File types**.
+Ao terminar a instalação, o instalador associa ao KPlayer os arquivos mais comuns, como MP4, MKV, AVI, MOV, WMV, WebM, TS, MP3, FLAC, M4A e WAV. A versão portátil não mexe nas associações; registre as que quiser em Configurações → **Tipos de arquivo**.
 
 ## Como usar
 
@@ -58,7 +62,7 @@ Ao terminar a instalação, o instalador associa ao KPlayer os arquivos mais com
 2. Arraste um arquivo de vídeo ou de música para a janela. Você também pode clicar no logotipo ou pressionar `Ctrl+O` para escolher um arquivo.
 3. A reprodução começa na hora. Mova o mouse e os controles aparecem na parte de baixo; deixe-o parado por um momento e eles somem.
 4. `Space` pausa, `←` `→` pulam 5 segundos, `↑` `↓` ajustam o volume. `Enter` ou um clique duplo coloca em tela cheia, e `ESC` volta.
-5. O botão da lista de reprodução, no canto inferior direito, abre a janela da lista, e o botão de engrenagem ao lado abre as configurações (Settings).
+5. O botão da lista de reprodução, no canto inferior direito, abre a janela da lista, e o botão de engrenagem ao lado abre as configurações.
 
 ### A janela
 
@@ -66,115 +70,149 @@ Ao terminar a instalação, o instalador associa ao KPlayer os arquivos mais com
 
 | Elemento | O que faz |
 |---|---|
-| Barra superior | Nome do arquivo em reprodução. À direita: alfinete (sempre visível) · minimizar · tela cheia · fechar |
-| Barra de progresso | Clique ou arraste para ir a outro ponto. Passe o mouse para ver o tempo daquele ponto em um balão; se o arquivo tiver capítulos, aparecem marcas de capítulo |
+| Barra superior | O arquivo em reprodução, no formato `nome da pasta > nome do arquivo [posição/total]`. À direita: alfinete (sempre visível) · minimizar · tela cheia · fechar |
+| Barra de progresso | Clique ou arraste para ir a outro ponto. Passe o mouse para ver uma prévia da cena e o tempo daquele ponto em um balão; se o arquivo tiver capítulos, aparecem marcas de capítulo |
 | ⏮ ▶ ⏭ | Arquivo anterior / reproduzir-pausar / próximo arquivo |
 | Alto-falante | Clique para silenciar. Passe o mouse para abrir a barra de volume |
 | Tempo | Posição atual / duração total |
 | Legendas | Mostrar/ocultar legendas — aparece só em arquivos com legendas |
-| Engrenagem | Configurações (Settings) |
+| Engrenagem | Configurações |
 | Lista | Abrir/fechar a janela da lista de reprodução |
 
-Arraste qualquer ponto da janela para movê-la e arraste uma borda para redimensioná-la. Ao mudar o volume ou a velocidade, o novo valor aparece por um instante no centro da tela.
+Arraste qualquer ponto da janela para movê-la e arraste uma borda para redimensioná-la. Segure `Shift` ao arrastar uma borda para redimensionar mantendo a proporção do vídeo. Ao mudar o volume ou a velocidade, o novo valor aparece por um instante no centro da tela.
 
 **Menu do botão direito**
 
 | Menu | O que faz |
 |---|---|
-| Open file / Open folder | Escolher um arquivo ou pasta, adicionar à lista e reproduzir |
-| Screen size | 50% · 100% · 150% · 200% do tamanho do vídeo, Full screen, Full screen (stretched) |
-| Created by Kilho | Abre o site |
+| Abrir arquivo / Abrir pasta | Escolher um arquivo ou pasta, adicionar à lista e reproduzir |
+| Tamanho da tela | 50% · 100% · 150% · 200% do tamanho do vídeo, Tela cheia, Tela cheia (esticada) |
+| Repetição A-B | Definir início A-B · Definir fim A-B · Remover repetição A-B |
+| Reproduzir de trás para frente (experimental) | Reproduz o arquivo atual ao contrário (escolha de novo para voltar ao normal) |
+| Lista de reprodução / Configurações | Abre a janela da lista de reprodução ou a janela de configurações |
+| Criado por Kilho | Abre o site |
+| Sair | Fecha o programa |
 
 **Janela da lista de reprodução**
 
 | Botão | O que faz |
 |---|---|
-| Repeat | Alterna entre No repeat → Repeat all → Repeat one |
-| Shuffle | Liga/desliga a ordem aleatória |
-| + | Adicionar — File / Folder |
-| − | Remover — Selected files / Unselected files / All items / Missing files |
+| Repetir | Alterna entre Sem repetição → Repetir tudo → Repetir uma |
+| Aleatório | Liga/desliga a ordem aleatória |
+| + | Adicionar — Arquivo / Pasta |
+| − | Remover — Arquivos selecionados / Arquivos não selecionados / Tudo / Arquivos ausentes |
+| Lupa | Pesquisar na lista — mostra só os itens que contêm o que você digitar |
 
-Dê um clique duplo em um item para reproduzi-lo; a tecla `Delete` tira os itens selecionados da lista (os arquivos em si não são excluídos). O item em reprodução aparece em outra cor.
+Dê um clique duplo em um item para reproduzi-lo; a tecla `Delete` tira os itens selecionados da lista (os arquivos em si não são excluídos). O item em reprodução aparece em outra cor. Assim que a janela da lista abre, você já pode escolher um item com as setas e reproduzi-lo com `Enter`.
 
 ### Como…
 
 **Assistir a uma série em ordem a partir do episódio 1**
 Basta abrir um episódio. O KPlayer procura na mesma pasta arquivos cujos nomes seguem uma numeração (`Episódio 1`·`Episódio 2`, `S01E01`·`S01E02` e assim por diante) e os coloca na lista em ordem numérica — `2` vem antes de `10`. Se você abrir o episódio 3, a lista começa no episódio 1, mas a reprodução começa no episódio 3.
+- Mesmo sem número, arquivos cujo nome começa igual, como `Filme` e `Filme 2`, entram juntos.
 - Abrir um vídeo não puxa os arquivos de música da mesma pasta, e abrir uma música não puxa os vídeos.
-- Para adicionar todos os arquivos do mesmo tipo da pasta, defina Settings → **General → Auto-add files in folder** como **All files**; para adicionar só o arquivo que você abriu, defina como **Off**.
+- Para adicionar todos os arquivos do mesmo tipo da pasta, defina Configurações → **Geral → Adicionar automaticamente arquivos da pasta** como **Todos os arquivos**; para adicionar só o arquivo que você abriu, defina como **Desativado**.
 
 **Começar uma lista nova / adicionar ao final da lista**
 Solte arquivos na **janela principal** e a lista atual é esvaziada e substituída pelos arquivos soltos, que começam a tocar na hora. Solte-os na **janela da lista de reprodução** e eles são adicionados depois da lista existente, tocando a partir do primeiro adicionado. Um arquivo que já está na lista nunca entra duas vezes.
 
 **Adicionar uma pasta inteira**
-Arraste uma pasta para a janela ou use o botão direito → **Open folder**. O KPlayer procura também nas subpastas e adiciona apenas os arquivos que consegue reproduzir; imagens, documentos e outros arquivos são ignorados automaticamente.
+Arraste uma pasta para a janela ou use o botão direito → **Abrir pasta**. O KPlayer procura também nas subpastas e adiciona apenas os arquivos que consegue reproduzir; imagens, documentos e outros arquivos são ignorados automaticamente.
 
 **Abrir vários arquivos pelo Explorador de Arquivos**
-Selecione vários arquivos no Explorador de Arquivos e pressione Enter: todos vão para uma única janela do KPlayer já aberta, o primeiro arquivo toca e os demais entram na lista. O que acontece quando o KPlayer já está aberto é definido em Settings → **General → If already running**.
-- **Play in running player** (padrão) — o arquivo recém-aberto toca na janela que já está aberta.
-- **Add to running playlist** — continua tocando o que você estava assistindo e só adiciona à lista. Prático para juntar músicas enquanto ouve.
-- **Allow multiple** — abre uma nova janela para cada arquivo. Use para comparar dois vídeos lado a lado.
+Selecione vários arquivos no Explorador de Arquivos e pressione Enter: todos vão para uma única janela do KPlayer já aberta, o primeiro arquivo toca e os demais entram na lista. O que acontece quando o KPlayer já está aberto é definido em Configurações → **Geral → Se já estiver em execução**.
+- **Reproduzir na janela aberta** (padrão) — o arquivo recém-aberto toca na janela que já está aberta.
+- **Adicionar à lista da janela aberta** — continua tocando o que você estava assistindo e só adiciona à lista. Prático para juntar músicas enquanto ouve.
+- **Permitir várias instâncias** — abre uma nova janela para cada arquivo. Use para comparar dois vídeos lado a lado.
 
 **Abrir listas de reprodução M3U ou PLS**
 Abra ou solte um arquivo de lista de reprodução e as faixas indicadas nele entram na lista e tocam a partir da primeira. Caminhos escritos em relação à pasta do arquivo de lista funcionam, assim como listas salvas no Bloco de Notas com nomes com acentos ou em outros alfabetos.
 
 **Ouvir músicas em ordem aleatória**
-Ative o botão **Shuffle** na janela da lista de reprodução. Nenhuma faixa se repete até a lista inteira tocar; depois de uma volta completa, a lista é embaralhada de novo e a reprodução continua. O botão anterior (⏮) volta pela ordem em que você realmente ouviu. Passe o mouse sobre o botão para ver a descrição do modo atual.
+Ative o botão **Aleatório** na janela da lista de reprodução. Nenhuma faixa se repete até a lista inteira tocar; depois de uma volta completa, a lista é embaralhada de novo e a reprodução continua. O botão anterior (⏮) volta pela ordem em que você realmente ouviu. Passe o mouse sobre o botão para ver a descrição do modo atual.
 
 **Repetir uma faixa / repetir a lista sem parar**
-Clique no botão **Repeat** da janela da lista de reprodução para mudar para **Repeat one** ou **Repeat all**. Repeat one tem prioridade mesmo com a ordem aleatória ligada. Com No repeat, a reprodução para no fim da lista, mantendo o último quadro na tela.
+Clique no botão **Repetir** da janela da lista de reprodução para mudar para **Repetir uma** ou **Repetir tudo**. Repetir uma tem prioridade mesmo com a ordem aleatória ligada. Com Sem repetição, a reprodução para no fim da lista, mantendo o último quadro na tela.
+
+**Organizar os arquivos que você já assistiu**
+Clique com o botão direito em um item na janela da lista → **Remover**. **Remover selecionados da lista**, **Limpar a lista** e **Remover arquivos inexistentes da lista** apenas tiram os itens da lista, enquanto **Excluir arquivo** manda o próprio arquivo para a Lixeira. **Excluir arquivo (com legendas)** manda também os arquivos de legenda com o mesmo nome. Antes aparece uma confirmação.
 
 **Reordenar a lista**
 Segure um item e arraste para cima ou para baixo. Selecione vários itens com `Ctrl` ou `Shift` para movê-los juntos. Arraste até a borda de cima ou de baixo e a lista rola sozinha.
 
 **Manter na lista arquivos de um pen drive ou de uma unidade de rede**
-Desconectar a unidade não tira os arquivos dela da lista; esses itens passam a ser mostrados com o caminho completo. Quando chega a vez de um deles, um aviso rápido "File not found" aparece na tela e o KPlayer passa para o próximo arquivo. Reconecte a unidade e os itens voltam ao normal sozinhos. Para retirar os arquivos que realmente não existem mais, use **− → Missing files** na janela da lista de reprodução.
+Desconectar a unidade não tira os arquivos dela da lista; esses itens passam a ser mostrados com o caminho completo. Quando chega a vez de um deles, um aviso rápido "Arquivo não encontrado" aparece na tela e o KPlayer passa para o próximo arquivo. Reconecte a unidade e os itens voltam ao normal sozinhos. Para retirar os arquivos que realmente não existem mais, use **− → Arquivos ausentes** na janela da lista de reprodução.
 
 **Manter a lista para a próxima vez**
-Com Settings → **General → Save playlist** ligado (padrão), a lista que você tinha ao fechar o KPlayer volta na próxima vez. Mesmo que você inicie o KPlayer com um clique duplo em um arquivo no Explorador de Arquivos, é esse arquivo que toca, e não a primeira faixa da lista antiga. Para começar sempre com a lista vazia, defina como **Off**.
+Com Configurações → **Geral → Salvar lista de reprodução** ligado (padrão), a lista que você tinha ao fechar o KPlayer volta na próxima vez. Mesmo que você inicie o KPlayer com um clique duplo em um arquivo no Explorador de Arquivos, é esse arquivo que toca, e não a primeira faixa da lista antiga. Para começar sempre com a lista vazia, defina como **Desativado**.
+Com **Lembrar o último arquivo reproduzido** ativado (padrão), o arquivo que você estava vendo vem selecionado na lista, e ao reproduzi-lo ele continua de onde parou. Um arquivo assistido quase até o fim começa do início.
 
-**Ligar as legendas**
-As legendas começam desligadas. Ao abrir um arquivo com legendas, um **botão de legendas** aparece na parte de baixo; clique nele ou pressione `V`. Arquivos de legenda com o mesmo nome do vídeo (`filme.srt`, `filme.pt.srt` e assim por diante) são carregados automaticamente.
-- Para sempre mostrar as legendas, defina Settings → **Subtitles → Show subtitles by default** como **On**.
+**Ligar e desligar as legendas**
+Quando um arquivo tem legendas, elas aparecem desde o início. Clique no **botão de legendas** na parte de baixo ou pressione `V` para desligá-las e ligá-las. Arquivos de legenda na mesma pasta cujo nome contém o nome do vídeo (`filme.srt`, `filme.pt.srt` e assim por diante) são carregados automaticamente.
+- Para começar com as legendas desligadas, defina Configurações → **Legendas → Mostrar legendas por padrão** como **Desativado**.
+- Escolha quais legendas são carregadas automaticamente em **Carregar legendas externas automaticamente** — **Somente o mesmo nome** · **Nomes que contêm o nome do vídeo** (padrão) · **Todas as legendas da pasta** · **Desativado**.
+- Para usar um arquivo de legenda com outro nome, solte-o na janela do player ou na janela da lista e ele é adicionado ao vídeo atual na hora.
 - Se houver várias faixas de legenda, troque com `J` / `Shift+J`.
-- Em arquivos MKV com várias faixas, o KPlayer escolhe primeiro as legendas no idioma de exibição do Windows e, se não houver, em inglês. Para preferir outros idiomas, liste-os em ordem em **Preferred subtitle languages**, por exemplo `ja,jpn,en,eng`.
+- Em arquivos MKV com várias faixas, o KPlayer escolhe primeiro as legendas no idioma da interface e, se não houver, em inglês. Para preferir outros idiomas, liste-os em ordem em **Idiomas de legenda preferidos**, por exemplo `ja,jpn,en,eng`.
 
 **Deixar as legendas mais legíveis ou mudar o tamanho e a posição**
-Em Settings → **Subtitles**, altere o tamanho, a fonte, o negrito, a cor do texto, a espessura e a cor do contorno, a sombra, a posição vertical e o alinhamento. As mudanças aparecem na hora no player, então você pode ajustar enquanto assiste. Para descer as legendas para a faixa preta abaixo do vídeo, ajuste **Vertical position**.
-Para legendas com efeitos e estilos (ASS), como as de karaokê, defina **Prefer subtitle file style** como **On** para que apareçam do jeito definido no arquivo de legenda.
+Em Configurações → **Legendas**, altere o tamanho, a fonte, o negrito, a cor do texto, a espessura e a cor do contorno, a sombra, a posição vertical e o alinhamento. As mudanças aparecem na hora no player, então você pode ajustar enquanto assiste. Para descer as legendas para a faixa preta abaixo do vídeo, ajuste **Posição vertical**.
+Para legendas com efeitos e estilos (ASS), como as de karaokê, defina **Preferir o estilo do arquivo de legenda** como **Ativado** para que apareçam do jeito definido no arquivo de legenda.
 
 **Assistir a aulas e reuniões mais rápido**
-`C` acelera em 0,1×, `X` desacelera, `]` / `[` mudam em 10%, e `Z` volta para 1,0×. O intervalo vai de 0,25× a 4×, e a velocidade atual aparece por um instante no centro da tela a cada mudança.
+`C` acelera, `X` desacelera e `Z` volta para 1,0×. O intervalo vai de 0,25× a 4×, e a velocidade atual aparece por um instante no centro da tela a cada mudança.
+- Escolha quanto cada toque muda a velocidade em Configurações → **Geral → Passo de velocidade**: 0.1x (padrão), 0.25x ou 0.5x.
+- Para assistir a várias aulas seguidas, defina **Manter a velocidade de reprodução** como **Ativado** e o próximo arquivo é reproduzido na mesma velocidade.
 
 **Encontrar a cena exata que você quer**
 `Shift+←` / `Shift+→` movem exatamente 1 segundo, e `,` / `.` avançam ou recuam um quadro. Em vídeos com capítulos, `Ctrl+←` / `Ctrl+→` pulam entre capítulos, e os capítulos também aparecem marcados na barra de progresso.
 
+**Rever uma cena ou um trecho várias vezes (repetição A-B)**
+Pressione `[` onde o trecho começa e `]` onde ele termina, e só esse trecho se repete. O trecho aparece em cor na barra de progresso, e `\` desfaz a repetição. Se você marcar só o fim, a repetição vai do início até esse ponto. O menu do botão direito → **Repetição A-B** faz o mesmo, e a repetição se desfaz sozinha quando você passa para outro arquivo.
+Para posicionar os pontos com mais precisão, `Ctrl+[` / `Ctrl+]` adiantam o início ou o fim em um quadro, e `Alt+[` / `Alt+]` atrasam em um quadro. Com o vídeo pausado, o quadro do ponto movido aparece na tela, então dá para ajustar olhando.
+Útil para ouvir uma frase várias vezes ao estudar um idioma ou repetir um trecho ao praticar um instrumento.
+
+**Assistir a um vídeo de trás para frente**
+Botão direito → **Reproduzir de trás para frente (experimental)** e o vídeo corre ao contrário a partir da posição atual. Escolha de novo para voltar ao sentido normal; o próximo arquivo sempre começa no sentido normal.
+
 **Salvar uma cena como imagem**
-Pressione `S` e o quadro atual é salvo na sua **Área de Trabalho** com um número adicionado ao nome do arquivo, como `filme.mp4-0001.jpg`. Mude a pasta e o formato (JPG/PNG) em Settings → **General → Screenshot folder / Format**. Escolha PNG para imagens sem perda de qualidade.
+Pressione `S` e o quadro atual é salvo na sua **Área de Trabalho** com um número adicionado ao nome do arquivo, como `filme.mp4-0001.jpg`. Mude a pasta e o formato (JPG/PNG) em Configurações → **Geral → Pasta de capturas de tela / Formato**. Escolha PNG para imagens sem perda de qualidade.
 
 **Assistir em uma janela pequena enquanto trabalha**
-Clique no botão **alfinete** da barra superior e a janela fica sempre por cima das outras (a janela da lista de reprodução também). Reduza a janela e deixe-a em um canto da tela. O botão direito → **Screen size → 50%** reduz de uma vez para a metade do tamanho do vídeo.
+Clique no botão **alfinete** da barra superior e a janela fica sempre por cima das outras (a janela da lista de reprodução também). Reduza a janela e deixe-a em um canto da tela. O botão direito → **Tamanho da tela → 50%** reduz de uma vez para a metade do tamanho do vídeo.
+
+Pressione `1` · `2` · `3` · `4` para mudar a janela de uma vez para 50% · 100% · 150% · 200% do tamanho do vídeo. Em vídeos gravados na vertical, cada toque em `R` gira a imagem 90 graus no sentido horário, e o formato da janela acompanha.
 
 **Escolher o tamanho da janela ao abrir um vídeo**
-Escolha em Settings → **General → Window size on play**.
-- **Keep last size** (padrão) — o tamanho que você sempre usa.
-- **Fit to video size** — ajusta a janela ao tamanho original de cada vídeo. Se for maior que a tela, ela é reduzida para caber, mantendo a proporção.
-- **Full screen** — começa em tela cheia assim que um vídeo é aberto.
+Escolha em Configurações → **Geral → Tamanho da janela ao reproduzir**.
+- **Manter o último tamanho** (padrão) — o tamanho que você sempre usa.
+- **Ajustar ao tamanho do vídeo** — ajusta a janela ao tamanho original de cada vídeo. Se for maior que a tela, ela é reduzida para caber, mantendo a proporção.
+- **Tela cheia** — começa em tela cheia assim que um vídeo é aberto.
 
 A posição e o tamanho da janela são lembrados depois que você fecha o KPlayer e, se aquele monitor tiver sido desconectado, a janela abre em uma tela visível.
 
 **Preencher a tela com um vídeo de outra proporção**
-O botão direito → **Screen size → Full screen (stretched)** estica o vídeo por todo o monitor, sem faixas pretas. Ao sair da tela cheia, a proporção original volta. Se você usa muito, defina o clique duplo como **Stretched full screen / restore** em Settings → **Mouse**.
+O botão direito → **Tamanho da tela → Tela cheia (esticada)** estica o vídeo por todo o monitor, sem faixas pretas. Ao sair da tela cheia, a proporção original volta. Se você usa muito, defina o clique duplo como **Tela cheia esticada / restaurar** em Configurações → **Mouse**.
+
+**Deixar a barra superior e a barra de controle sempre à vista, ou escondê-las de vez**
+Em Configurações → **Geral**, defina **Barra de título** (a barra superior) e **Barra de controle** cada uma como **Sempre mostrar**, **Ocultar automaticamente** (padrão) ou **Nunca mostrar**. Escolha **Sempre mostrar** para manter à vista o nome da pasta e o tempo de reprodução, ou **Nunca mostrar** para ver só o vídeo mesmo ao mover o mouse. Avisos como volume e velocidade continuam aparecendo com Nunca mostrar.
+Com Ocultar automaticamente, ao avançar ou voltar com teclas como `←` `→`, as duas barras aparecem por um instante com a posição atual, sem precisar mover o mouse.
+
+**Controlar a reprodução com as teclas de mídia do teclado**
+As teclas reproduzir/pausar, parar, próxima faixa e faixa anterior do seu teclado funcionam direto, mesmo enquanto você olha a janela de outro programa. Parar interrompe a reprodução e volta ao início. O aviso de volume mostra o nome do arquivo em reprodução.
 
 **Igualar o volume que varia de um vídeo para outro**
-A **normalização de volume** vem ligada por padrão: ela aumenta os diálogos baixos e reduz os efeitos altos. Para diminuir ainda mais a diferença, defina Settings → **Audio → Normalization strength** como **Strong**; para ouvir o som original, defina **Use volume normalization** como **Off**. O volume inicial é definido em **Default volume**.
+A **normalização de volume** vem ligada por padrão: ela aumenta os diálogos baixos e reduz os efeitos altos. Para diminuir ainda mais a diferença, defina Configurações → **Áudio → Intensidade da normalização** como **Forte**; para ouvir o som original, defina **Usar normalização de volume** como **Desativado**. O volume inicial é definido em **Volume padrão**.
 Aumentar o volume enquanto está silenciado tira o silêncio automaticamente.
 
+**Mandar o som para outras caixas de som ou fones de ouvido**
+Escolha um dispositivo em Configurações → **Áudio → Dispositivo de saída** e o som muda na hora. O padrão é **Automático**, que segue o dispositivo padrão do Windows.
+
 **Avançar e voltar com a roda em vez de mudar o volume (mudar as ações do mouse)**
-Em Settings → **Mouse**, escolha uma função para Left button single click, Left button double click, Middle button click, Wheel up e Wheel down. Por exemplo, defina a roda como **Seek forward / Seek backward**, o clique simples como **Play/Pause** e o botão do meio como **Play next file**.
+Em Configurações → **Mouse**, escolha uma função para Clique simples do botão esquerdo, Clique duplo do botão esquerdo, Clique do botão do meio, Roda para cima, Roda para baixo, Botão Voltar e Botão Avançar. Por exemplo, defina a roda como **Avançar / Retroceder**, o clique simples como **Reproduzir/Pausar** e o botão do meio como **Reproduzir próximo arquivo**.
 
 **Usar as teclas com que você está acostumado**
-Em Settings → **Shortcuts**, selecione uma ação, clique na caixa abaixo e pressione a tecla (ou combinação de teclas) que quiser. **Clear** remove uma tecla, e **Default shortcuts** restaura as originais. Você também pode definir teclas para **Playlist**, **Settings** e **Always on top**, que não têm tecla por padrão. Os atalhos padrão são:
+Em Configurações → **Atalhos**, clique na caixa de tecla ao lado da ação que quer mudar e pressione a tecla (ou combinação de teclas). `Esc` cancela, e `Backspace` restaura a tecla padrão daquela ação. Se outra ação já usa a tecla, o KPlayer avisa e não muda nada. Você também pode definir teclas para **Parar**, **Velocidade -10%** / **Velocidade +10%**, **Lista de reprodução**, **Configurações** e **Sempre visível**, que não têm tecla por padrão. A tecla que você segura para redimensionar a janela mantendo a proporção (`Shift` · `Ctrl` · `Alt`) também é escolhida neste cartão, em **Redimensionar mantendo a proporção**. Os atalhos padrão são:
 
 | Tecla | Ação |
 |---|---|
@@ -191,89 +229,86 @@ Em Settings → **Shortcuts**, selecione uma ação, clique na caixa abaixo e pr
 | `V` | Mostrar/ocultar legendas |
 | `J` / `Shift+J` | Faixa de legenda seguinte / anterior |
 | `S` | Captura de tela |
-| `X` / `C` | Velocidade −0,1 / +0,1 |
-| `[` / `]` | Velocidade −10% / +10% |
+| `X` / `C` | Diminuir / Aumentar a velocidade (pelo passo de velocidade) |
 | `Z` | Velocidade 1.0x |
+| `[` / `]` / `\` | Definir início / fim A-B / Remover repetição A-B |
+| `Ctrl+[` / `Ctrl+]` | Início / Fim A-B −1 quadro |
+| `Alt+[` / `Alt+]` | Início / Fim A-B +1 quadro |
+| `1` / `2` / `3` / `4` | Tamanho da tela 50% / 100% / 150% / 200% |
+| `R` | Girar vídeo |
 | `Ctrl+O` | Abrir arquivo |
 | `TAB` | Painel de informações (fixo) |
+| Teclas de mídia | Reproduzir/pausar · parar · próxima · anterior (fixas) |
 
 **Ver os detalhes do arquivo (codec, resolução, taxa de bits)**
 Pressione `TAB` durante a reprodução para ver em uma só tela o nome, o formato e o tamanho do arquivo, o codec, a resolução e a taxa de quadros do vídeo, se a decodificação por hardware está em uso, o codec, os canais e a taxa de amostragem do áudio, a faixa de legenda e o volume. As informações são atualizadas a cada segundo; pressione `TAB` de novo para fechar.
 
 **Abrir arquivos de vídeo no KPlayer com um clique duplo**
-Em Settings → **File types**, marque as extensões que quiser. **Common types** marca os formatos mais usados e **Select all** marca todos os 38; cada um é registrado no momento em que você o marca. Os arquivos registrados pelo KPlayer ganham um ícone por extensão.
-No Windows 10 e 11, você precisa escolher o aplicativo padrão por conta própria, então as extensões cujo aplicativo padrão é outro programa mostram a marca **[Not applied]**. Clique na marca para abrir direto o seletor de aplicativos padrão do Windows e escolha o KPlayer. **Open Windows default apps settings** abre as Configurações do Windows para você mudar tudo de uma vez.
+Em Configurações → **Tipos de arquivo**, marque as extensões que quiser. **Tipos comuns** marca os formatos mais usados e **Selecionar tudo** marca todos os 38; cada um é registrado no momento em que você o marca. Os arquivos registrados pelo KPlayer ganham um ícone por extensão.
+No Windows 10 e 11, você precisa escolher o aplicativo padrão por conta própria, então as extensões cujo aplicativo padrão é outro programa mostram a marca **[Não aplicado]**. Clique na marca para abrir direto o seletor de aplicativos padrão do Windows e escolha o KPlayer. **Abrir configurações de aplicativos padrão do Windows** abre as Configurações do Windows para você mudar tudo de uma vez.
 - Se você mover a pasta portátil para outro lugar, as associações passam a apontar para o novo local na próxima vez que você executar o KPlayer.
 - Desinstalar a versão instalada devolve ao estado anterior todas as associações registradas pelo KPlayer.
 
 **Restaurar as configurações**
-Clique em **Default** na parte de baixo da janela Settings para voltar todas as configurações, atalhos e ações do mouse aos valores padrão. As associações de arquivo não mudam.
+Clique em **Redefinir** no canto inferior esquerdo da janela de configurações para voltar todas as configurações, atalhos e ações do mouse aos valores padrão. O idioma da interface e as associações de arquivo não mudam.
 
 **Ajustar a saída de vídeo à sua placa de vídeo**
-Em Settings → **Video**, escolha **Hardware decoding** (Auto (safe) / Auto / Disabled), **Output driver**, **Graphics API** (Auto / Direct3D 11 / OpenGL / Vulkan), **Display sync**, **Upscaler** e **Deinterlace**. Na maioria dos casos, os valores padrão são os melhores. As configurações deste cartão passam a valer na próxima vez que você iniciar o KPlayer.
+Em Configurações → **Vídeo**, escolha **Decodificação por hardware** (Automático (seguro) / Automático / Não usar), **Driver de saída**, **API gráfica** (Automático / Direct3D 11 / OpenGL / Vulkan), **Sincronização de exibição**, **Ampliador de imagem** e **Desentrelaçamento**. Na maioria dos casos, os valores padrão são os melhores. As configurações deste cartão passam a valer na próxima vez que você iniciar o KPlayer (a super-resolução vale na hora).
+
+**Ver vídeos pequenos com nitidez em uma janela grande (super-resolução)**
+Se você tem placa de vídeo NVIDIA RTX ou Intel, escolha-a em Configurações → **Vídeo → Super-resolução (VSR)**. Quando o vídeo é menor que a janela, ele é ampliado com nitidez até o tamanho da janela, em até 4×. O recurso correspondente também precisa estar ativado nas configurações do driver de vídeo (na NVIDIA, "RTX Video Enhancement" no painel de controle). O painel de informações do `TAB` mostra se ele está ativo.
 
 ## Configuração
 
-As configurações são alteradas nos cartões da janela Settings e salvas imediatamente (o cartão **Video** passa a valer depois de reiniciar).
+As configurações são alteradas nos cartões da janela de configurações e salvas imediatamente (o cartão **Vídeo**, exceto a super-resolução, passa a valer depois de reiniciar).
 
 | Cartão | Item | Padrão |
 |---|---|---|
-| General | Repeat mode · Shuffle | No repeat · Off |
-| | Save playlist | On |
-| | Auto-add files in folder | Related files only |
-| | If already running | Play in running player |
-| | Screenshot folder · Format | Desktop · JPG |
-| | Always on top | Off |
-| | Window size on play | Keep last size |
-| Video | Hardware decoding · Output driver · Graphics API · Display sync · Upscaler · Deinterlace | Auto (safe) · gpu · Auto · Display resample · lanczos · Auto |
-| Audio | Default volume | 100 |
-| | Use volume normalization · Normalization strength | On · Medium |
-| Subtitles | Show subtitles by default | Off |
-| | Subtitle size · Preferred subtitle languages | 55 · Idioma de exibição do Windows + inglês |
-| | Font · Bold · Text color · Outline width · Outline color · Shadow · Vertical position · Alignment | (Default) · Off · White · 3 · Black · 0 · 100 · Center |
-| | Prefer subtitle file style | Off |
-| File types | Register per extension · Default app picker | O instalador registra os tipos comuns |
-| Shortcuts | Teclas para 30 ações | Tabela acima |
-| Mouse | Single click · Double click · Middle button · Wheel up/down | Do nothing · Full screen / restore · Do nothing · Volume up/down |
+| Geral | Modo de repetição · Reprodução aleatória | Sem repetição · Desativado |
+| | Salvar lista de reprodução · Lembrar o último arquivo reproduzido | Ativado · Ativado |
+| | Manter a velocidade de reprodução · Passo de velocidade | Desativado · 0.1x |
+| | Adicionar automaticamente arquivos da pasta | Somente arquivos relacionados |
+| | Se já estiver em execução | Reproduzir na janela aberta |
+| | Pasta de capturas de tela · Formato | Área de Trabalho · JPG |
+| | Sempre visível | Desativado |
+| | Tamanho da janela ao reproduzir | Manter o último tamanho |
+| | Visualização na barra de busca | Ativado |
+| | Barra de título · Barra de controle | Ocultar automaticamente · Ocultar automaticamente |
+| | Idioma | Automático (formato regional do Windows) |
+| Vídeo | Decodificação por hardware · Driver de saída · API gráfica · Sincronização de exibição · Ampliador de imagem · Desentrelaçamento | Automático (seguro) · Alta qualidade · Automático · Reamostragem de exibição · Lanczos · Automático |
+| | Super-resolução (VSR) | Não usar |
+| Áudio | Dispositivo de saída · Volume padrão | Automático · 100 |
+| | Usar normalização de volume · Intensidade da normalização | Ativado · Média |
+| Legendas | Mostrar legendas por padrão · Carregar legendas externas automaticamente | Ativado · Nomes que contêm o nome do vídeo |
+| | Tamanho da legenda · Idiomas de legenda preferidos | 55 · Idioma da interface + inglês |
+| | Fonte · Negrito · Cor do texto · Espessura do contorno · Cor do contorno · Sombra · Posição vertical · Alinhamento | (Padrão) · Desativado · Branco · 3 · Preto · 0 · 100 · Centro |
+| | Preferir o estilo do arquivo de legenda | Desativado |
+| Tipos de arquivo | Registro por extensão · Seletor de aplicativo padrão | O instalador registra os tipos comuns |
+| Atalhos | Teclas para 43 ações · Redimensionar mantendo a proporção | Tabela acima · Shift + arrastar |
+| Mouse | Clique simples · Clique duplo · Botão do meio · Roda para cima/para baixo · Botão Voltar/Avançar | Não fazer nada · Tela cheia / restaurar · Não fazer nada · Aumentar volume / Diminuir volume · Não fazer nada |
 
-As configurações e a lista de reprodução ficam na mesma pasta do programa, então mover a pasta portátil leva tudo junto.
+As configurações e a lista de reprodução ficam na mesma pasta do programa, então mover a pasta portátil leva tudo junto. A janela de configurações segue o tema claro ou escuro do Windows.
 
-O idioma da interface segue o idioma de exibição do Windows (coreano, inglês, japonês, chinês, russo, italiano, francês, espanhol, árabe — inglês para os demais idiomas).
+O idioma da interface segue de início o formato regional do Windows; mude em Configurações → **Geral → Idioma** e a mudança vale na hora. Os idiomas disponíveis são coreano, inglês, alemão, japonês, francês, chinês (simplificado e tradicional), holandês, sueco, dinamarquês, norueguês, espanhol, italiano, português (Brasil e Portugal), árabe, polonês, turco, indonésio, vietnamita, híndi, russo e tailandês; os demais idiomas aparecem em inglês.
 
 ## Requisitos
 
 - Windows 10 ou Windows 11, **64 bits**
 - Nenhum codec ou componente adicional precisa ser instalado.
-- A Internet é usada apenas para avisos de nova versão.
 
 ## Atualizações
 
 O KPlayer **não** se atualiza sozinho. Ao iniciar, ele verifica se há uma nova versão e mostra um aviso; se você optar por obtê-la, a página de download é aberta e o programa é fechado. Novas versões são publicadas manualmente após verificação interna e anunciadas na [página do KPlayer](https://kilho.net/kplayer). Veja o [aviso sobre a política de atualizações](https://en.kilho.net/archives/notice/2940).
 
-## Compilar a partir do código-fonte
-
-O código é público em [github.com/newkilho/KPlayer](https://github.com/newkilho/KPlayer). Ele é compilado com o [Lazarus](https://www.lazarus-ide.org/) 4.x (FPC 3.2.2, Win64) e precisa de:
-
-- [LibMPVDelphi](https://github.com/nbuyer/libmpvdelphi) — as units de ligação com a libmpv
-- `laz.virtualtreeview_package` — o pacote Virtual Treeview que vem com o Lazarus
-- `libmpv-2.dll` ao lado de `KPlayer.exe` na hora de executar
-
-Copie `Const-sample.inc` para `Const.inc` e compile com `lazbuild KPlayer.lpi`. No entanto, uma biblioteca compartilhada (klib), responsável pela verificação de atualizações, pela tradução e mais, fica fora do repositório, portanto o executável não pode ser gerado apenas com o repositório.
-
-## Contribuindo
-
-Relatos de bugs e sugestões são bem-vindos via GitHub Issues ou pelo [fórum](https://kilho.top/forum/qna).
-
 ## Licença
 
 O programa KPlayer é **Freeware**. Use-o gratuitamente em qualquer lugar — no trabalho, em casa, em órgãos públicos e em escolas — e redistribua-o livremente em qualquer lugar.
 
-O código-fonte é licenciado sob a **GNU GPL v2 ou posterior**. Os componentes de código aberto usados, incluindo o mecanismo de reprodução libmpv (GPL-2.0-or-later), estão listados em `THIRD-PARTY-NOTICES.txt` na pasta de instalação.
+Os componentes de código aberto usados, incluindo o mecanismo de reprodução libmpv (LGPL), e suas licenças podem ser vistos em Configurações → **Sobre**.
 
 ## Links
 
 - Site: <https://kilho.net/kplayer>
-- Código-fonte: <https://github.com/newkilho/KPlayer>
 - Fórum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 

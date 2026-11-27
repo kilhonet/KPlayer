@@ -8,7 +8,6 @@ English · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [日�
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0078D4)
 ![License](https://img.shields.io/badge/license-Freeware-brightgreen)
-![Source](https://img.shields.io/badge/source-GPL--2.0--or--later-lightgrey)
 [![Download](https://img.shields.io/badge/download-kilho.net-orange)](https://down.kilho.net/kplayer?lang=en)
 
 ![KPlayer screenshot](images/kplayer-en.webp)
@@ -29,13 +28,20 @@ Every keyboard shortcut and mouse action can be changed, and subtitles can be st
 - **Drag and drop** — drop on the main window to replace the list and play right away, or on the playlist window to add to the list. Drop a folder and only its media files are added.
 - **Next episodes added automatically** — opening a file queues the related files in the same folder (Episode 1, Episode 2…) in order.
 - **Playlist** — drag to reorder, repeat (all or one), shuffle, and the list is remembered after you close the program.
-- **Subtitles** — show/hide, track switching, font, size, color, bold, outline, shadow, position and alignment, and automatic subtitle language selection based on your Windows display language.
-- **Playback control** — chapter skipping, frame stepping, speed (0.25×–4.0×), screenshots (JPG/PNG).
+- **Subtitles** — reads SMI, SRT, ASS, SSA, VTT, SUB/IDX and SUP subtitles and loads subtitle files containing the video's name automatically. Show/hide, track switching, font, size, color, bold, outline, shadow, position and alignment, and automatic subtitle language selection based on the interface language. Drop a subtitle file on the window to add it to the current video right away.
+- **Playback control** — chapter skipping, frame stepping, speed (0.25×–4.0×, adjustable step, can carry over to the next file), video rotation, screenshots (JPG/PNG).
+- **Resume** — when you start KPlayer again, the file you were watching is selected, and playing it picks up where you left off.
+- **A-B repeat** — press `[` at the start and `]` at the end to loop just that section. The section is marked on the progress bar, and you can move its start and end one frame at a time.
+- **Play backward** — turn it on from the right-click menu and the video runs in reverse.
+- **Keyboard media keys** — the play/pause, stop, next and previous keys work even while you use another program.
 - **Info panel** — press `TAB` to see file, codec, resolution, frame and audio details at a glance.
-- **Volume normalization** — narrows the gap between quiet and loud sounds (adjustable strength).
-- **Custom shortcuts and mouse** — assign keys for 30 actions and choose what click, double-click, middle button and wheel do.
+- **Volume normalization** — narrows the gap between quiet and loud sounds (adjustable strength). You can also choose the audio output device.
+- **Music playback** — music without cover art is shown as a spinning record with the track title.
+- **Super resolution (VSR)** — on NVIDIA RTX and Intel graphics, sharpens small videos as they are scaled up to the window size.
+- **Custom shortcuts and mouse** — assign keys for 43 actions and choose what click, double-click, middle button, wheel and the back/forward buttons do.
 - **File associations** — register file types one by one in Settings and open the Windows default app picker directly.
-- **Clean look** — borderless dark window, always on top, remembers window position and size.
+- **Clean look** — borderless dark window, always on top, remembers window position and size. You can also keep the top bar and the control bar always visible, or hide them completely.
+- **23 languages** — available in 23 languages including Korean, English, Japanese and Chinese (Simplified and Traditional); in Arabic the layout switches to right-to-left.
 
 ## Download / Installation
 
@@ -64,8 +70,8 @@ After installation, the installer associates common files such as MP4, MKV, AVI,
 
 | Element | What it does |
 |---|---|
-| Top bar | Name of the file playing. On the right: pin (always on top) · minimize · full screen · close |
-| Progress bar | Click or drag to seek. Hover to see the time at that point in a tooltip; chapter marks appear if the file has chapters |
+| Top bar | The file playing, as `folder name > file name [position/total]`. On the right: pin (always on top) · minimize · full screen · close |
+| Progress bar | Click or drag to seek. Hover to see a preview of the scene and the time at that point; chapter marks appear if the file has chapters |
 | ⏮ ▶ ⏭ | Previous file / play-pause / next file |
 | Speaker | Click to mute. Hover to slide out the volume bar |
 | Time | Current position / total length |
@@ -73,7 +79,7 @@ After installation, the installer associates common files such as MP4, MKV, AVI,
 | Gear | Settings |
 | List | Open/close the playlist window |
 
-Drag anywhere on the window to move it, and drag an edge to resize it. When you change the volume or speed, the new value shows briefly in the middle of the screen.
+Drag anywhere on the window to move it, and drag an edge to resize it. Hold `Shift` while dragging an edge to resize while keeping the video's aspect ratio. When you change the volume or speed, the new value shows briefly in the middle of the screen.
 
 **Right-click menu**
 
@@ -81,7 +87,11 @@ Drag anywhere on the window to move it, and drag an edge to resize it. When you 
 |---|---|
 | Open file / Open folder | Pick a file or folder, add it to the list and play |
 | Screen size | 50% · 100% · 150% · 200% of the video size, Full screen, Full screen (stretched) |
+| A-B repeat | Set A-B start · Set A-B end · Clear A-B repeat |
+| Play backward (experimental) | Plays the current file in reverse (choose it again to return to normal) |
+| Playlist / Settings | Opens the playlist window or the Settings window |
 | Created by Kilho | Opens the website |
+| Exit | Closes the program |
 
 **Playlist window**
 
@@ -91,13 +101,15 @@ Drag anywhere on the window to move it, and drag an edge to resize it. When you 
 | Shuffle | Turns shuffle on/off |
 | + | Add — File / Folder |
 | − | Remove — Selected files / Unselected files / All items / Missing files |
+| Magnifier | Search playlist — shows only the items containing what you type |
 
-Double-click an item to play it; the `Delete` key removes the selected items from the list (the files themselves are not deleted). The item that is playing is shown in a different color.
+Double-click an item to play it; the `Delete` key removes the selected items from the list (the files themselves are not deleted). The item that is playing is shown in a different color. As soon as the playlist window opens, you can pick an item with the arrow keys and play it with `Enter`.
 
 ### How to…
 
 **Watch a series from episode 1 in order**
 Just open one episode. KPlayer looks in the same folder for files whose names continue with a number (`Episode 1`·`Episode 2`, `S01E01`·`S01E02` and so on) and adds them to the list in numeric order — `2` comes before `10`. If you open episode 3, the list starts at episode 1 but playback starts at episode 3.
+- Files that share the beginning of the name, such as `Movie` and `Movie 2`, come along even without episode numbers.
 - Opening a video does not pull in music files from the same folder, and opening music does not pull in videos.
 - To add every file of the same kind in the folder, set Settings → **General → Auto-add files in folder** to **All files**; to add only the file you opened, set it to **Off**.
 
@@ -122,6 +134,9 @@ Turn on the **Shuffle** button in the playlist window. No track repeats until th
 **Repeat one track / loop the whole list**
 Click the **Repeat** button in the playlist window to switch to **Repeat one** or **Repeat all**. Repeat one takes priority even when shuffle is on. With No repeat, playback stops at the end of the list, keeping the last frame on screen.
 
+**Tidy up files you have finished watching**
+Right-click an item in the playlist window → **Remove**. **Remove selected from list**, **Clear list** and **Remove missing files from list** only take items off the list, while **Delete file** moves the file itself to the Recycle Bin. **Delete file (with subtitles)** also moves the subtitle files with the same name. A confirmation appears first.
+
 **Reorder the list**
 Grab an item and drag it up or down. Select several items with `Ctrl` or `Shift` to move them together. Drag to the top or bottom edge and the list scrolls by itself.
 
@@ -130,28 +145,43 @@ Unplugging the drive does not remove its files from the list; those items are sh
 
 **Keep the list for next time**
 With Settings → **General → Save playlist** on (default), the list you had when you closed KPlayer comes back the next time. Even if you start KPlayer by double-clicking a file in File Explorer, that file plays, not the first track of the old list. To start with an empty list every time, set it to **Off**.
+With **Remember last played file** on (default), the file you were watching is selected in the list, and playing it picks up where you left off. A file you had watched almost to the end starts from the beginning.
 
-**Turn on subtitles**
-Subtitles start out off. When you open a file with subtitles, a **subtitles button** appears at the bottom; click it or press `V`. Subtitle files with the same name as the video (`movie.srt`, `movie.en.srt` and so on) are loaded automatically.
-- To always show subtitles, set Settings → **Subtitles → Show subtitles by default** to **On**.
+**Turn subtitles on and off**
+When a file has subtitles, they show from the start. Click the **subtitles button** at the bottom or press `V` to turn them off and on. Subtitle files in the same folder whose names contain the video's name (`movie.srt`, `movie.en.srt` and so on) are loaded automatically.
+- To start with subtitles off, set Settings → **Subtitles → Show subtitles by default** to **Off**.
+- Choose which subtitle files are loaded automatically under **Auto-load external subtitles** — **Same name only** · **Names containing the video name** (default) · **All subtitles in the folder** · **Off**.
+- To use a subtitle file with a different name, drop it on the player window or the playlist window and it is added to the current video right away.
 - If there are several subtitle tracks, switch with `J` / `Shift+J`.
-- For MKV files with several tracks, KPlayer picks subtitles in your Windows display language first, then English. To prefer other languages, list them in order in **Preferred subtitle languages**, for example `ja,jpn,en,eng`.
+- For MKV files with several tracks, KPlayer picks subtitles in the interface language first, then English. To prefer other languages, list them in order in **Preferred subtitle languages**, for example `ja,jpn,en,eng`.
 
 **Make subtitles easier to read, or change their size and position**
 Under Settings → **Subtitles**, change the size, font, bold, text color, outline width and color, shadow, vertical position and alignment. Changes show on the player right away, so you can adjust while you watch. To move subtitles down into the black bar below the video, adjust **Vertical position**.
 For styled subtitles with effects (ASS), such as karaoke subtitles, set **Prefer subtitle file style** to **On** so they look the way the subtitle file intends.
 
 **Watch lectures and meetings faster**
-`C` speeds up by 0.1×, `X` slows down, `]` / `[` change it by 10%, and `Z` returns to 1.0×. The range is 0.25× to 4×, and the current speed shows briefly in the middle of the screen each time you change it.
+`C` speeds up, `X` slows down, and `Z` returns to 1.0×. The range is 0.25× to 4×, and the current speed shows briefly in the middle of the screen each time you change it.
+- Choose how much each press changes the speed under Settings → **General → Speed step**: 0.1x (default), 0.25x or 0.5x.
+- When you watch several lectures in a row, set **Keep playback speed** to **On** and the next file plays at the same speed.
 
 **Find the exact scene you want**
 `Shift+←` / `Shift+→` move exactly 1 second, and `,` / `.` step one frame backward or forward. In videos with chapters, `Ctrl+←` / `Ctrl+→` jump between chapters, and the chapters are marked on the progress bar.
+
+**Replay one scene or one passage over and over (A-B repeat)**
+Press `[` where the section starts and `]` where it ends, and just that section loops. The section is shown in color on the progress bar, and `\` clears the loop. If you set only the end, the loop runs from the beginning to that point. The right-click → **A-B repeat** menu does the same, and the loop clears by itself when you move to another file.
+To place the points more precisely, `Ctrl+[` / `Ctrl+]` move the start or end one frame earlier, and `Alt+[` / `Alt+]` one frame later. While paused, the frame at the moved point is shown, so you can adjust while you look.
+Handy for hearing one sentence many times when studying a language, or looping a passage when practicing an instrument.
+
+**Watch a video backward**
+Right-click → **Play backward (experimental)** and the video runs in reverse from the current position. Choose it again to return to the normal direction; the next file always starts playing forward.
 
 **Save a scene as an image**
 Press `S` and the current frame is saved to your **Desktop** with a number added to the file name, like `movie.mp4-0001.jpg`. Change the folder and format (JPG/PNG) under Settings → **General → Screenshot folder / Format**. Choose PNG for lossless images.
 
 **Watch in a small window while you work**
 Click the **pin** button in the top bar and the window stays on top of other windows (the playlist window too). Shrink it and park it in a corner of the screen. Right-click → **Screen size → 50%** halves it to half the video size in one step.
+
+Press `1` · `2` · `3` · `4` to resize the window to 50% · 100% · 150% · 200% of the video size at once. For videos shot in portrait, each press of `R` rotates the picture 90 degrees clockwise, and the window shape follows.
 
 **Choose the window size when a video opens**
 Choose under Settings → **General → Window size on play**.
@@ -164,15 +194,25 @@ The window position and size are remembered after you close KPlayer, and if that
 **Fill the screen with a video of a different aspect ratio**
 Right-click → **Screen size → Full screen (stretched)** stretches the video over the whole monitor with no black bars. Leaving full screen restores the original ratio. If you use it often, set the double-click to **Stretched full screen / restore** under Settings → **Mouse**.
 
+**Keep the top bar and control bar always visible, or hide them completely**
+Under Settings → **General**, set **Title bar** (the top bar) and **Control bar** each to **Always show**, **Auto-hide** (default) or **Never show**. Choose **Always show** to keep the folder name and playback time in view, or **Never show** to see only the video even when you move the mouse. Notices such as volume and speed still appear with Never show.
+With Auto-hide, seeking with keys such as `←` `→` briefly shows both bars with the current position, with no need to move the mouse.
+
+**Control playback with your keyboard's media keys**
+Your keyboard's play/pause, stop, next track and previous track keys work right away, even while you are looking at another program's window. Stop halts playback and goes back to the beginning. The volume pop-up shows the name of the file that is playing.
+
 **Even out volume that jumps between videos**
 **Volume normalization** is on by default: it raises quiet dialogue and tames loud effects. To narrow the gap further, set Settings → **Audio → Normalization strength** to **Strong**; to hear the original sound, set **Use volume normalization** to **Off**. The starting volume is set with **Default volume**.
 Raising the volume while muted unmutes automatically.
 
+**Send the sound to other speakers or headphones**
+Choose a device under Settings → **Audio → Output device** and the sound switches right away. The default is **Auto**, which follows the Windows default device.
+
 **Seek with the wheel instead of changing the volume (change mouse actions)**
-Under Settings → **Mouse**, pick a function for Left button single click, Left button double click, Middle button click, Wheel up and Wheel down. For example, set the wheel to **Seek forward / Seek backward**, a single click to **Play/Pause**, and the middle button to **Play next file**.
+Under Settings → **Mouse**, pick a function for Left button single click, Left button double click, Middle button click, Wheel up, Wheel down, Back button and Forward button. For example, set the wheel to **Seek forward / Seek backward**, a single click to **Play/Pause**, and the middle button to **Play next file**.
 
 **Use keys you are used to**
-Under Settings → **Shortcuts**, select an action, click the box below and press the key (or key combination) you want. **Clear** removes a key, and **Default shortcuts** restores the originals. You can also assign keys to **Playlist**, **Settings** and **Always on top**, which have no key by default. The default shortcuts are:
+Under Settings → **Shortcuts**, click the key box next to the action you want to change and press the key (or key combination). `Esc` cancels, and `Backspace` restores that action's default key. If another action already uses the key, KPlayer tells you and leaves it unchanged. You can also assign keys to **Stop**, **Speed -10%** / **Speed +10%**, **Playlist**, **Settings** and **Always on top**, which have no key by default. The key you hold to resize the window while keeping the aspect ratio (`Shift` · `Ctrl` · `Alt`) is also chosen on this card, under **Resize keeping aspect ratio**. The default shortcuts are:
 
 | Key | Action |
 |---|---|
@@ -189,11 +229,16 @@ Under Settings → **Shortcuts**, select an action, click the box below and pres
 | `V` | Show/hide subtitles |
 | `J` / `Shift+J` | Next / Previous subtitle track |
 | `S` | Screenshot |
-| `X` / `C` | Speed −0.1 / +0.1 |
-| `[` / `]` | Speed −10% / +10% |
+| `X` / `C` | Decrease / Increase speed (by the speed step) |
 | `Z` | Speed 1.0x |
+| `[` / `]` / `\` | Set A-B start / end / Clear A-B repeat |
+| `Ctrl+[` / `Ctrl+]` | A-B start / end −1 frame |
+| `Alt+[` / `Alt+]` | A-B start / end +1 frame |
+| `1` / `2` / `3` / `4` | Screen size 50% / 100% / 150% / 200% |
+| `R` | Rotate video |
 | `Ctrl+O` | Open file |
 | `TAB` | Info panel (fixed) |
+| Media keys | Play/pause · stop · next · previous (fixed) |
 
 **See file details (codec, resolution, bitrate)**
 Press `TAB` during playback to see the file name, format and size, the video codec, resolution and frame rate, whether hardware decoding is in use, the audio codec, channels and sample rate, the subtitle track and the volume on one screen. It refreshes every second; press `TAB` again to close it.
@@ -205,73 +250,65 @@ On Windows 10 and 11 you have to choose the default app yourself, so extensions 
 - Uninstalling the installed version restores every association KPlayer registered to what it was before.
 
 **Reset settings**
-Click **Default** at the bottom of the Settings window to return all settings, shortcuts and mouse actions to their defaults. File associations are not changed.
+Click **Reset** at the bottom left of the Settings window to return all settings, shortcuts and mouse actions to their defaults. The interface language and file associations are not changed.
 
 **Tune video output for your graphics card**
-Under Settings → **Video**, choose **Hardware decoding** (Auto (safe) / Auto / Disabled), **Output driver**, **Graphics API** (Auto / Direct3D 11 / OpenGL / Vulkan), **Display sync**, **Upscaler** and **Deinterlace**. The defaults are best in most cases. Settings on this card take effect the next time you start KPlayer.
+Under Settings → **Video**, choose **Hardware decoding** (Auto (safe) / Auto / Disabled), **Output driver**, **Graphics API** (Auto / Direct3D 11 / OpenGL / Vulkan), **Display sync**, **Upscaler** and **Deinterlace**. The defaults are best in most cases. Settings on this card take effect the next time you start KPlayer (super resolution applies right away).
+
+**Watch small videos sharply in a large window (super resolution)**
+If you have NVIDIA RTX or Intel graphics, pick your graphics card under Settings → **Video → Super resolution (VSR)**. When the video is smaller than the window, it is sharpened as it is scaled up to the window size, up to 4×. The matching feature must also be turned on in the graphics driver settings (for NVIDIA, "RTX Video Enhancement" in the control panel). The `TAB` info panel shows whether it is active.
 
 ## Configuration
 
-Settings are changed on the cards of the Settings window and saved immediately (the **Video** card takes effect after a restart).
+Settings are changed on the cards of the Settings window and saved immediately (the **Video** card, apart from super resolution, takes effect after a restart).
 
 | Card | Item | Default |
 |---|---|---|
 | General | Repeat mode · Shuffle | No repeat · Off |
-| | Save playlist | On |
+| | Save playlist · Remember last played file | On · On |
+| | Keep playback speed · Speed step | Off · 0.1x |
 | | Auto-add files in folder | Related files only |
 | | If already running | Play in running player |
 | | Screenshot folder · Format | Desktop · JPG |
 | | Always on top | Off |
 | | Window size on play | Keep last size |
-| Video | Hardware decoding · Output driver · Graphics API · Display sync · Upscaler · Deinterlace | Auto (safe) · gpu · Auto · Display resample · lanczos · Auto |
-| Audio | Default volume | 100 |
+| | Seek bar preview | On |
+| | Title bar · Control bar | Auto-hide · Auto-hide |
+| | Language | Auto (Windows regional format) |
+| Video | Hardware decoding · Output driver · Graphics API · Display sync · Upscaler · Deinterlace | Auto (safe) · High quality · Auto · Display resample · Lanczos · Auto |
+| | Super resolution (VSR) | Disabled |
+| Audio | Output device · Default volume | Auto · 100 |
 | | Use volume normalization · Normalization strength | On · Medium |
-| Subtitles | Show subtitles by default | Off |
-| | Subtitle size · Preferred subtitle languages | 55 · Windows display language + English |
+| Subtitles | Show subtitles by default · Auto-load external subtitles | On · Names containing the video name |
+| | Subtitle size · Preferred subtitle languages | 55 · Interface language + English |
 | | Font · Bold · Text color · Outline width · Outline color · Shadow · Vertical position · Alignment | (Default) · Off · White · 3 · Black · 0 · 100 · Center |
 | | Prefer subtitle file style | Off |
 | File types | Register per extension · Default app picker | Installer registers common types |
-| Shortcuts | Keys for 30 actions | Table above |
-| Mouse | Single click · Double click · Middle button · Wheel up/down | Do nothing · Full screen / restore · Do nothing · Volume up/down |
+| Shortcuts | Keys for 43 actions · Resize keeping aspect ratio | Table above · Shift + drag |
+| Mouse | Single click · Double click · Middle button · Wheel up/down · Back/Forward button | Do nothing · Full screen / restore · Do nothing · Volume up/down · Do nothing |
 
-Settings and the playlist are stored in the same folder as the program, so moving the portable folder takes them along.
+Settings and the playlist are stored in the same folder as the program, so moving the portable folder takes them along. The Settings window follows the Windows light or dark theme.
 
-The interface language follows your Windows display language (Korean, English, Japanese, Chinese, Russian, Italian, French, Spanish, Arabic — English for other languages).
+The interface language first follows your Windows regional format setting; change it under Settings → **General → Language** and it applies right away. Supported languages are Korean, English, German, Japanese, French, Chinese (Simplified and Traditional), Dutch, Swedish, Danish, Norwegian, Spanish, Italian, Portuguese (Brazil and Portugal), Arabic, Polish, Turkish, Indonesian, Vietnamese, Hindi, Russian and Thai; other languages show in English.
 
 ## Requirements
 
 - Windows 10 or Windows 11, **64-bit**
 - No codecs or other components to install.
-- An internet connection is used only for new-version notices.
 
 ## Updates
 
 KPlayer does **not** update itself. At startup it checks for a new version and shows a notice; if you choose to get it, the download page opens and the program closes. New versions are released manually after internal testing and announced on the [KPlayer page](https://kilho.net/kplayer). See the [update policy notice](https://en.kilho.net/archives/notice/2940).
 
-## Building from Source
-
-The source is available at [github.com/newkilho/KPlayer](https://github.com/newkilho/KPlayer). It is built with [Lazarus](https://www.lazarus-ide.org/) 4.x (FPC 3.2.2, Win64) and needs:
-
-- [LibMPVDelphi](https://github.com/nbuyer/libmpvdelphi) — the libmpv binding units
-- `laz.virtualtreeview_package` — the Virtual Treeview package that ships with Lazarus
-- `libmpv-2.dll` next to `KPlayer.exe` at run time
-
-Copy `Const-sample.inc` to `Const.inc` and build with `lazbuild KPlayer.lpi`. However, a shared library (klib) that handles update checks, translation and more lives outside the repository, so the repository alone does not produce an executable.
-
-## Contributing
-
-Please send bug reports and suggestions through GitHub issues or the [forum](https://kilho.top/forum/qna).
-
 ## License
 
 The KPlayer program is **freeware**. You can use it free of charge anywhere — at the office, at home, in government offices or at school — and redistribute it freely anywhere.
 
-The source code is licensed under the **GNU GPL v2 or later**. The open-source components used, including the playback engine libmpv (GPL-2.0-or-later), are listed in `THIRD-PARTY-NOTICES.txt` in the installation folder.
+The open-source components used, including the playback engine libmpv (LGPL), and their licenses can be viewed under Settings → **About**.
 
 ## Links
 
 - Website: <https://kilho.net/kplayer>
-- Source: <https://github.com/newkilho/KPlayer>
 - Forum: <https://kilho.top/forum/qna>
 - X (Twitter): <https://www.twitter.com/kilhonet>
 
